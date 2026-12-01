@@ -1,9 +1,9 @@
 ---
 pages:
-  "/": 693
+  "/": 704
   "/posts/op4a05/": 25
   "/posts/mpu0/": 63
-  "/posts/op4a01/": 126
+  "/posts/op4a01/": 128
   "/posts/Linux-Lichee01/": 77
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 60
@@ -15,7 +15,7 @@ pages:
   "/verify-ignore-build-test": 1
   "/posts/Linux-Lichee05/": 92
   "/posts/Linux-Lichee02/": 114
-  "/posts/Linux-BBB-serial/": 51
+  "/posts/Linux-BBB-serial/": 52
   "/tags/lichee/": 12
   "/posts/Linux-Lichee04/": 51
   "/posts/Buildroot/": 19
@@ -31,8 +31,8 @@ pages:
   "/posts/op4a02/": 59
   "/posts/Linux-BBB-wlan/": 30
   "/posts/Fix-vmware/": 246
-  "/posts/Linux-udev/": 108
-  "/posts/MCU-Pico2/": 194
+  "/posts/Linux-udev/": 109
+  "/posts/MCU-Pico2/": 195
   "/posts/SIMD/": 74
   "/posts/MCU-Pico4/": 152
   "/about/": 32
@@ -40,7 +40,7 @@ pages:
   "/posts/CH32V003-01/": 108
   "/posts/Linux-BBB-eth/": 52
   "/posts/Clang/": 97
-  "/posts/MCU-DP1/": 27
+  "/posts/MCU-DP1/": 28
   "/posts/Arm-Cortex-FPU/": 49
   "/posts/MCU-Pico/": 53
   "/posts/Debugger/": 118
@@ -60,7 +60,7 @@ pages:
   "/posts/glibc-libc": 1
   "/posts/timing": 2
   "/posts/arm-cortex-fpu2": 1
-  "/page2/": 21
+  "/page2/": 22
   "/posts/gitspare/": 68
   "/posts/early-console": 1
   "/posts/PCAN/": 137
@@ -70,7 +70,7 @@ pages:
   "/posts/op4a05": 1
   "/posts/PortableFW/": 26
   "/posts/Linux-BBB-mount/": 29
-  "/posts/Linux-usermod/": 47
+  "/posts/Linux-usermod/": 49
   "/posts/Quantization/": 47
   "/archives": 1
   "/tags": 1
@@ -81,7 +81,7 @@ pages:
   "/categories/fix": 1
   "/posts/mcu-pico1": 1
   "/posts/linux-remote": 2
-  "/tags/": 23
+  "/tags/": 24
   "/categories/linux/": 7
   "/categories/til/": 7
   "/posts/gitchrypick/": 15
@@ -151,7 +151,7 @@ pages:
   "/posts/ripgrep-vs-grep": 1
   "/posts/mpu2": 1
   "/posts/static-dynamic-lib/": 12
-  "/posts/kb-shortcut/": 8
+  "/posts/kb-shortcut/": 9
   "/tags/build-system": 1
   "/posts/sigsys01/": 5
   "/tags/mcu": 1
@@ -159,3 +159,5 @@ pages:
   "/posts/mcu-pico4": 1
   "/posts/ch32v003-01": 1
   "/posts/trip0": 1
+  "/posts/linux-lichee02": 1
+  "/about": 1
