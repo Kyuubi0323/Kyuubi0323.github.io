@@ -1,19 +1,19 @@
 ---
 pages:
-  "/": 704
+  "/": 720
   "/posts/op4a05/": 25
   "/posts/mpu0/": 63
-  "/posts/op4a01/": 128
+  "/posts/op4a01/": 131
   "/posts/Linux-Lichee01/": 77
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 60
   "/posts/mpu1/": 69
   "/posts/op4a04/": 55
-  "/posts/op4a03/": 68
+  "/posts/op4a03/": 69
   "/page3/": 28
   "/posts/MCU-Pico3/": 32
   "/verify-ignore-build-test": 1
-  "/posts/Linux-Lichee05/": 92
+  "/posts/Linux-Lichee05/": 94
   "/posts/Linux-Lichee02/": 114
   "/posts/Linux-BBB-serial/": 52
   "/tags/lichee/": 12
@@ -30,16 +30,16 @@ pages:
   "/tags/build-system/": 6
   "/posts/op4a02/": 59
   "/posts/Linux-BBB-wlan/": 30
-  "/posts/Fix-vmware/": 246
+  "/posts/Fix-vmware/": 247
   "/posts/Linux-udev/": 109
   "/posts/MCU-Pico2/": 195
   "/posts/SIMD/": 74
-  "/posts/MCU-Pico4/": 152
+  "/posts/MCU-Pico4/": 153
   "/about/": 32
-  "/categories/": 57
+  "/categories/": 59
   "/posts/CH32V003-01/": 108
   "/posts/Linux-BBB-eth/": 52
-  "/posts/Clang/": 97
+  "/posts/Clang/": 98
   "/posts/MCU-DP1/": 28
   "/posts/Arm-Cortex-FPU/": 49
   "/posts/MCU-Pico/": 53
@@ -49,11 +49,11 @@ pages:
   "/posts/Terminal/": 18
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 48
-  "/posts/MCU-Pico1/": 53
-  "/posts/Timing/": 203
-  "/posts/devicetree/": 98
+  "/posts/MCU-Pico1/": 56
+  "/posts/Timing/": 204
+  "/posts/devicetree/": 102
   "/posts/Linux-BBB/": 46
-  "/posts/OpenOcd/": 86
+  "/posts/OpenOcd/": 89
   "/posts/tmux/": 62
   "/posts/poetry": 1
   "/categories/poetry": 1
@@ -61,20 +61,20 @@ pages:
   "/posts/timing": 2
   "/posts/arm-cortex-fpu2": 1
   "/page2/": 22
-  "/posts/gitspare/": 68
+  "/posts/gitspare/": 72
   "/posts/early-console": 1
-  "/posts/PCAN/": 137
+  "/posts/PCAN/": 138
   "/posts/Early-console/": 52
   "/posts/op4a06/": 32
-  "/posts/Memorylayout/": 132
+  "/posts/Memorylayout/": 136
   "/posts/op4a05": 1
   "/posts/PortableFW/": 26
-  "/posts/Linux-BBB-mount/": 29
+  "/posts/Linux-BBB-mount/": 32
   "/posts/Linux-usermod/": 49
-  "/posts/Quantization/": 47
+  "/posts/Quantization/": 48
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 83
+  "/posts/glibc-libc/": 84
   "/posts/simd": 1
   "/posts/MCU-DP3/": 22
   "/posts/openocd": 2
@@ -84,7 +84,7 @@ pages:
   "/tags/": 24
   "/categories/linux/": 7
   "/categories/til/": 7
-  "/posts/gitchrypick/": 15
+  "/posts/gitchrypick/": 17
   "/posts/Buildroot": 3
   "/posts/op4a03": 2
   "/tags/sharing": 2
@@ -99,7 +99,7 @@ pages:
   "/posts/Cmake1/": 18
   "/posts/miniconda/": 20
   "/posts/Poetry/": 39
-  "/categories/ai/": 8
+  "/categories/ai/": 9
   "/categories/licheepi/": 7
   "/posts/Arm-CortexM/": 46
   "/categories/embedded-systems/": 6
@@ -108,13 +108,13 @@ pages:
   "/page5/": 10
   "/posts/Linux-Remote/": 23
   "/archives/": 28
-  "/posts/tun/": 164
+  "/posts/tun/": 167
   "/categories/fix/": 6
   "/categories/development-tools/": 5
-  "/tags/can/": 1
+  "/tags/can/": 2
   "/categories/ch32v/": 4
   "/categories/git/": 7
-  "/posts/ripgrep-vs-grep/": 36
+  "/posts/ripgrep-vs-grep/": 39
   "/posts/Linux-BBB-screen/": 8
   "/categories/mcu/": 4
   "/posts/Cmake0/": 12
@@ -150,7 +150,7 @@ pages:
   "/posts/linux-bbb-serial": 1
   "/posts/ripgrep-vs-grep": 1
   "/posts/mpu2": 1
-  "/posts/static-dynamic-lib/": 12
+  "/posts/static-dynamic-lib/": 15
   "/posts/kb-shortcut/": 9
   "/tags/build-system": 1
   "/posts/sigsys01/": 5
