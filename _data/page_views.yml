@@ -1,9 +1,9 @@
 ---
 pages:
-  "/": 720
+  "/": 727
   "/posts/op4a05/": 25
   "/posts/mpu0/": 63
-  "/posts/op4a01/": 131
+  "/posts/op4a01/": 133
   "/posts/Linux-Lichee01/": 77
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 60
@@ -17,10 +17,10 @@ pages:
   "/posts/Linux-Lichee02/": 114
   "/posts/Linux-BBB-serial/": 52
   "/tags/lichee/": 12
-  "/posts/Linux-Lichee04/": 51
+  "/posts/Linux-Lichee04/": 52
   "/posts/Buildroot/": 19
   "/tags/linux/": 12
-  "/tags/mcu/": 25
+  "/tags/mcu/": 26
   "/tags/arm/": 30
   "/tags/sharing/": 8
   "/tags/bbb/": 8
@@ -30,27 +30,27 @@ pages:
   "/tags/build-system/": 6
   "/posts/op4a02/": 59
   "/posts/Linux-BBB-wlan/": 30
-  "/posts/Fix-vmware/": 247
+  "/posts/Fix-vmware/": 248
   "/posts/Linux-udev/": 109
   "/posts/MCU-Pico2/": 195
   "/posts/SIMD/": 74
-  "/posts/MCU-Pico4/": 153
+  "/posts/MCU-Pico4/": 155
   "/about/": 32
   "/categories/": 59
   "/posts/CH32V003-01/": 108
   "/posts/Linux-BBB-eth/": 52
-  "/posts/Clang/": 98
+  "/posts/Clang/": 99
   "/posts/MCU-DP1/": 28
   "/posts/Arm-Cortex-FPU/": 49
-  "/posts/MCU-Pico/": 53
-  "/posts/Debugger/": 118
+  "/posts/MCU-Pico/": 54
+  "/posts/Debugger/": 119
   "/posts/MCU-DP2/": 35
   "/tags/cortexm": 1
   "/posts/Terminal/": 18
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 48
   "/posts/MCU-Pico1/": 56
-  "/posts/Timing/": 204
+  "/posts/Timing/": 206
   "/posts/devicetree/": 102
   "/posts/Linux-BBB/": 46
   "/posts/OpenOcd/": 89
@@ -63,15 +63,15 @@ pages:
   "/page2/": 22
   "/posts/gitspare/": 72
   "/posts/early-console": 1
-  "/posts/PCAN/": 138
+  "/posts/PCAN/": 139
   "/posts/Early-console/": 52
-  "/posts/op4a06/": 32
-  "/posts/Memorylayout/": 136
+  "/posts/op4a06/": 33
+  "/posts/Memorylayout/": 137
   "/posts/op4a05": 1
   "/posts/PortableFW/": 26
   "/posts/Linux-BBB-mount/": 32
   "/posts/Linux-usermod/": 49
-  "/posts/Quantization/": 48
+  "/posts/Quantization/": 50
   "/archives": 1
   "/tags": 1
   "/posts/glibc-libc/": 84
@@ -108,7 +108,7 @@ pages:
   "/page5/": 10
   "/posts/Linux-Remote/": 23
   "/archives/": 28
-  "/posts/tun/": 167
+  "/posts/tun/": 169
   "/categories/fix/": 6
   "/categories/development-tools/": 5
   "/tags/can/": 2
@@ -144,7 +144,7 @@ pages:
   "/tags/life/": 2
   "/tags/tools": 1
   "/posts/trip1/": 20
-  "/posts/trip2/": 27
+  "/posts/trip2/": 28
   "/categories/poetry/": 1
   "/posts/mcu-pico": 2
   "/posts/linux-bbb-serial": 1
@@ -161,3 +161,4 @@ pages:
   "/posts/trip0": 1
   "/posts/linux-lichee02": 1
   "/about": 1
+  "/categories/embedded-systems": 1
