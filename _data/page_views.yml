@@ -1,13 +1,13 @@
 ---
 pages:
-  "/": 727
-  "/posts/op4a05/": 25
+  "/": 736
+  "/posts/op4a05/": 26
   "/posts/mpu0/": 63
   "/posts/op4a01/": 133
-  "/posts/Linux-Lichee01/": 77
+  "/posts/Linux-Lichee01/": 78
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 60
-  "/posts/mpu1/": 69
+  "/posts/mpu1/": 71
   "/posts/op4a04/": 55
   "/posts/op4a03/": 69
   "/page3/": 28
@@ -17,7 +17,7 @@ pages:
   "/posts/Linux-Lichee02/": 114
   "/posts/Linux-BBB-serial/": 52
   "/tags/lichee/": 12
-  "/posts/Linux-Lichee04/": 52
+  "/posts/Linux-Lichee04/": 53
   "/posts/Buildroot/": 19
   "/tags/linux/": 12
   "/tags/mcu/": 26
@@ -29,28 +29,28 @@ pages:
   "/tags/riscv/": 7
   "/tags/build-system/": 6
   "/posts/op4a02/": 59
-  "/posts/Linux-BBB-wlan/": 30
-  "/posts/Fix-vmware/": 248
+  "/posts/Linux-BBB-wlan/": 32
+  "/posts/Fix-vmware/": 249
   "/posts/Linux-udev/": 109
   "/posts/MCU-Pico2/": 195
   "/posts/SIMD/": 74
   "/posts/MCU-Pico4/": 155
-  "/about/": 32
-  "/categories/": 59
+  "/about/": 33
+  "/categories/": 60
   "/posts/CH32V003-01/": 108
-  "/posts/Linux-BBB-eth/": 52
+  "/posts/Linux-BBB-eth/": 53
   "/posts/Clang/": 99
-  "/posts/MCU-DP1/": 28
-  "/posts/Arm-Cortex-FPU/": 49
+  "/posts/MCU-DP1/": 29
+  "/posts/Arm-Cortex-FPU/": 50
   "/posts/MCU-Pico/": 54
   "/posts/Debugger/": 119
   "/posts/MCU-DP2/": 35
   "/tags/cortexm": 1
   "/posts/Terminal/": 18
   "/posts/MCU-DP4/": 35
-  "/posts/Arm-Cortex-FPU2/": 48
-  "/posts/MCU-Pico1/": 56
-  "/posts/Timing/": 206
+  "/posts/Arm-Cortex-FPU2/": 49
+  "/posts/MCU-Pico1/": 57
+  "/posts/Timing/": 208
   "/posts/devicetree/": 102
   "/posts/Linux-BBB/": 46
   "/posts/OpenOcd/": 89
@@ -63,15 +63,15 @@ pages:
   "/page2/": 22
   "/posts/gitspare/": 72
   "/posts/early-console": 1
-  "/posts/PCAN/": 139
+  "/posts/PCAN/": 140
   "/posts/Early-console/": 52
   "/posts/op4a06/": 33
-  "/posts/Memorylayout/": 137
+  "/posts/Memorylayout/": 141
   "/posts/op4a05": 1
   "/posts/PortableFW/": 26
   "/posts/Linux-BBB-mount/": 32
   "/posts/Linux-usermod/": 49
-  "/posts/Quantization/": 50
+  "/posts/Quantization/": 52
   "/archives": 1
   "/tags": 1
   "/posts/glibc-libc/": 84
@@ -108,9 +108,9 @@ pages:
   "/page5/": 10
   "/posts/Linux-Remote/": 23
   "/archives/": 28
-  "/posts/tun/": 169
+  "/posts/tun/": 171
   "/categories/fix/": 6
-  "/categories/development-tools/": 5
+  "/categories/development-tools/": 6
   "/tags/can/": 2
   "/categories/ch32v/": 4
   "/categories/git/": 7
