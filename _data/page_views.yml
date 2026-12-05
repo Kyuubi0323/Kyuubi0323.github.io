@@ -1,19 +1,19 @@
 ---
 pages:
-  "/": 736
+  "/": 740
   "/posts/op4a05/": 26
-  "/posts/mpu0/": 63
+  "/posts/mpu0/": 64
   "/posts/op4a01/": 133
   "/posts/Linux-Lichee01/": 78
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 60
-  "/posts/mpu1/": 71
-  "/posts/op4a04/": 55
+  "/posts/mpu1/": 72
+  "/posts/op4a04/": 56
   "/posts/op4a03/": 69
-  "/page3/": 28
+  "/page3/": 29
   "/posts/MCU-Pico3/": 32
   "/verify-ignore-build-test": 1
-  "/posts/Linux-Lichee05/": 94
+  "/posts/Linux-Lichee05/": 95
   "/posts/Linux-Lichee02/": 114
   "/posts/Linux-BBB-serial/": 52
   "/tags/lichee/": 12
@@ -29,15 +29,15 @@ pages:
   "/tags/riscv/": 7
   "/tags/build-system/": 6
   "/posts/op4a02/": 59
-  "/posts/Linux-BBB-wlan/": 32
+  "/posts/Linux-BBB-wlan/": 33
   "/posts/Fix-vmware/": 249
   "/posts/Linux-udev/": 109
-  "/posts/MCU-Pico2/": 195
+  "/posts/MCU-Pico2/": 198
   "/posts/SIMD/": 74
-  "/posts/MCU-Pico4/": 155
+  "/posts/MCU-Pico4/": 156
   "/about/": 33
   "/categories/": 60
-  "/posts/CH32V003-01/": 108
+  "/posts/CH32V003-01/": 109
   "/posts/Linux-BBB-eth/": 53
   "/posts/Clang/": 99
   "/posts/MCU-DP1/": 29
@@ -51,16 +51,16 @@ pages:
   "/posts/Arm-Cortex-FPU2/": 49
   "/posts/MCU-Pico1/": 57
   "/posts/Timing/": 208
-  "/posts/devicetree/": 102
+  "/posts/devicetree/": 103
   "/posts/Linux-BBB/": 46
-  "/posts/OpenOcd/": 89
+  "/posts/OpenOcd/": 91
   "/posts/tmux/": 62
   "/posts/poetry": 1
   "/categories/poetry": 1
   "/posts/glibc-libc": 1
   "/posts/timing": 2
   "/posts/arm-cortex-fpu2": 1
-  "/page2/": 22
+  "/page2/": 23
   "/posts/gitspare/": 72
   "/posts/early-console": 1
   "/posts/PCAN/": 140
@@ -68,7 +68,7 @@ pages:
   "/posts/op4a06/": 33
   "/posts/Memorylayout/": 141
   "/posts/op4a05": 1
-  "/posts/PortableFW/": 26
+  "/posts/PortableFW/": 27
   "/posts/Linux-BBB-mount/": 32
   "/posts/Linux-usermod/": 49
   "/posts/Quantization/": 52
@@ -112,14 +112,14 @@ pages:
   "/categories/fix/": 6
   "/categories/development-tools/": 6
   "/tags/can/": 2
-  "/categories/ch32v/": 4
+  "/categories/ch32v/": 5
   "/categories/git/": 7
   "/posts/ripgrep-vs-grep/": 39
   "/posts/Linux-BBB-screen/": 8
   "/categories/mcu/": 4
   "/posts/Cmake0/": 12
   "/categories/beaglebone/": 3
-  "/page4/": 15
+  "/page4/": 16
   "/tags/tools/": 7
   "/categories/tools/": 3
   "/categories/design-pattern/": 2
@@ -153,7 +153,7 @@ pages:
   "/posts/static-dynamic-lib/": 15
   "/posts/kb-shortcut/": 9
   "/tags/build-system": 1
-  "/posts/sigsys01/": 5
+  "/posts/sigsys01/": 6
   "/tags/mcu": 1
   "/tags/c/": 5
   "/posts/mcu-pico4": 1
