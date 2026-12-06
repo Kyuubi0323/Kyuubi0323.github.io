@@ -1,15 +1,15 @@
 ---
 pages:
-  "/": 740
+  "/": 743
   "/posts/op4a05/": 26
   "/posts/mpu0/": 64
-  "/posts/op4a01/": 133
+  "/posts/op4a01/": 134
   "/posts/Linux-Lichee01/": 78
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 60
   "/posts/mpu1/": 72
-  "/posts/op4a04/": 56
-  "/posts/op4a03/": 69
+  "/posts/op4a04/": 57
+  "/posts/op4a03/": 70
   "/page3/": 29
   "/posts/MCU-Pico3/": 32
   "/verify-ignore-build-test": 1
@@ -28,10 +28,10 @@ pages:
   "/tags/npu/": 8
   "/tags/riscv/": 7
   "/tags/build-system/": 6
-  "/posts/op4a02/": 59
-  "/posts/Linux-BBB-wlan/": 33
+  "/posts/op4a02/": 61
+  "/posts/Linux-BBB-wlan/": 34
   "/posts/Fix-vmware/": 249
-  "/posts/Linux-udev/": 109
+  "/posts/Linux-udev/": 111
   "/posts/MCU-Pico2/": 198
   "/posts/SIMD/": 74
   "/posts/MCU-Pico4/": 156
@@ -52,7 +52,7 @@ pages:
   "/posts/MCU-Pico1/": 57
   "/posts/Timing/": 208
   "/posts/devicetree/": 103
-  "/posts/Linux-BBB/": 46
+  "/posts/Linux-BBB/": 48
   "/posts/OpenOcd/": 91
   "/posts/tmux/": 62
   "/posts/poetry": 1
@@ -69,7 +69,7 @@ pages:
   "/posts/Memorylayout/": 141
   "/posts/op4a05": 1
   "/posts/PortableFW/": 27
-  "/posts/Linux-BBB-mount/": 32
+  "/posts/Linux-BBB-mount/": 33
   "/posts/Linux-usermod/": 49
   "/posts/Quantization/": 52
   "/archives": 1
@@ -108,7 +108,7 @@ pages:
   "/page5/": 10
   "/posts/Linux-Remote/": 23
   "/archives/": 28
-  "/posts/tun/": 171
+  "/posts/tun/": 172
   "/categories/fix/": 6
   "/categories/development-tools/": 6
   "/tags/can/": 2
@@ -117,7 +117,7 @@ pages:
   "/posts/ripgrep-vs-grep/": 39
   "/posts/Linux-BBB-screen/": 8
   "/categories/mcu/": 4
-  "/posts/Cmake0/": 12
+  "/posts/Cmake0/": 13
   "/categories/beaglebone/": 3
   "/page4/": 16
   "/tags/tools/": 7
