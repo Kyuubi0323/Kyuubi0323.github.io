@@ -1,10 +1,10 @@
 ---
 pages:
-  "/": 759
+  "/": 764
   "/posts/op4a05/": 27
   "/posts/mpu0/": 66
-  "/posts/op4a01/": 139
-  "/posts/Linux-Lichee01/": 79
+  "/posts/op4a01/": 140
+  "/posts/Linux-Lichee01/": 80
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 61
   "/posts/mpu1/": 73
@@ -30,11 +30,11 @@ pages:
   "/tags/build-system/": 6
   "/posts/op4a02/": 62
   "/posts/Linux-BBB-wlan/": 35
-  "/posts/Fix-vmware/": 257
+  "/posts/Fix-vmware/": 258
   "/posts/Linux-udev/": 113
-  "/posts/MCU-Pico2/": 202
-  "/posts/SIMD/": 75
-  "/posts/MCU-Pico4/": 162
+  "/posts/MCU-Pico2/": 203
+  "/posts/SIMD/": 76
+  "/posts/MCU-Pico4/": 163
   "/about/": 34
   "/categories/": 62
   "/posts/CH32V003-01/": 110
@@ -50,10 +50,10 @@ pages:
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 51
   "/posts/MCU-Pico1/": 59
-  "/posts/Timing/": 210
+  "/posts/Timing/": 211
   "/posts/devicetree/": 104
   "/posts/Linux-BBB/": 48
-  "/posts/OpenOcd/": 91
+  "/posts/OpenOcd/": 92
   "/posts/tmux/": 63
   "/posts/poetry": 1
   "/categories/poetry": 1
@@ -63,15 +63,15 @@ pages:
   "/page2/": 26
   "/posts/gitspare/": 73
   "/posts/early-console": 1
-  "/posts/PCAN/": 143
-  "/posts/Early-console/": 53
+  "/posts/PCAN/": 144
+  "/posts/Early-console/": 54
   "/posts/op4a06/": 35
-  "/posts/Memorylayout/": 145
+  "/posts/Memorylayout/": 146
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
   "/posts/Linux-BBB-mount/": 34
-  "/posts/Linux-usermod/": 50
-  "/posts/Quantization/": 57
+  "/posts/Linux-usermod/": 51
+  "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
   "/posts/glibc-libc/": 85
@@ -83,7 +83,7 @@ pages:
   "/posts/linux-remote": 2
   "/tags/": 25
   "/categories/linux/": 7
-  "/categories/til/": 8
+  "/categories/til/": 9
   "/posts/gitchrypick/": 19
   "/posts/Buildroot": 3
   "/posts/op4a03": 2
@@ -100,7 +100,7 @@ pages:
   "/posts/miniconda/": 22
   "/posts/Poetry/": 40
   "/categories/ai/": 9
-  "/categories/licheepi/": 13
+  "/categories/licheepi/": 14
   "/posts/Arm-CortexM/": 47
   "/categories/embedded-systems/": 7
   "/page6/": 13
@@ -114,7 +114,7 @@ pages:
   "/tags/can/": 2
   "/categories/ch32v/": 5
   "/categories/git/": 8
-  "/posts/ripgrep-vs-grep/": 40
+  "/posts/ripgrep-vs-grep/": 42
   "/posts/Linux-BBB-screen/": 9
   "/categories/mcu/": 4
   "/posts/Cmake0/": 14
