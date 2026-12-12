@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 764
+  "/": 768
   "/posts/op4a05/": 27
   "/posts/mpu0/": 66
   "/posts/op4a01/": 140
@@ -29,7 +29,7 @@ pages:
   "/tags/riscv/": 8
   "/tags/build-system/": 6
   "/posts/op4a02/": 62
-  "/posts/Linux-BBB-wlan/": 35
+  "/posts/Linux-BBB-wlan/": 36
   "/posts/Fix-vmware/": 258
   "/posts/Linux-udev/": 113
   "/posts/MCU-Pico2/": 203
@@ -43,15 +43,15 @@ pages:
   "/posts/MCU-DP1/": 29
   "/posts/Arm-Cortex-FPU/": 51
   "/posts/MCU-Pico/": 56
-  "/posts/Debugger/": 122
+  "/posts/Debugger/": 123
   "/posts/MCU-DP2/": 35
   "/tags/cortexm": 1
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
-  "/posts/Arm-Cortex-FPU2/": 51
+  "/posts/Arm-Cortex-FPU2/": 54
   "/posts/MCU-Pico1/": 59
   "/posts/Timing/": 211
-  "/posts/devicetree/": 104
+  "/posts/devicetree/": 105
   "/posts/Linux-BBB/": 48
   "/posts/OpenOcd/": 92
   "/posts/tmux/": 63
@@ -65,16 +65,16 @@ pages:
   "/posts/early-console": 1
   "/posts/PCAN/": 144
   "/posts/Early-console/": 54
-  "/posts/op4a06/": 35
-  "/posts/Memorylayout/": 146
+  "/posts/op4a06/": 36
+  "/posts/Memorylayout/": 147
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
   "/posts/Linux-BBB-mount/": 34
-  "/posts/Linux-usermod/": 51
+  "/posts/Linux-usermod/": 52
   "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 85
+  "/posts/glibc-libc/": 86
   "/posts/simd": 1
   "/posts/MCU-DP3/": 22
   "/posts/openocd": 2
@@ -108,7 +108,7 @@ pages:
   "/page5/": 12
   "/posts/Linux-Remote/": 24
   "/archives/": 29
-  "/posts/tun/": 174
+  "/posts/tun/": 175
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 2
