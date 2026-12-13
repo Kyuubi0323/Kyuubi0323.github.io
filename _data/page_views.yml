@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 768
+  "/": 774
   "/posts/op4a05/": 27
   "/posts/mpu0/": 66
   "/posts/op4a01/": 140
@@ -24,7 +24,7 @@ pages:
   "/tags/arm/": 31
   "/tags/sharing/": 9
   "/tags/bbb/": 10
-  "/tags/cortexm/": 5
+  "/tags/cortexm/": 6
   "/tags/npu/": 9
   "/tags/riscv/": 8
   "/tags/build-system/": 6
@@ -37,13 +37,13 @@ pages:
   "/posts/MCU-Pico4/": 163
   "/about/": 34
   "/categories/": 62
-  "/posts/CH32V003-01/": 110
+  "/posts/CH32V003-01/": 111
   "/posts/Linux-BBB-eth/": 55
-  "/posts/Clang/": 101
+  "/posts/Clang/": 102
   "/posts/MCU-DP1/": 29
-  "/posts/Arm-Cortex-FPU/": 51
+  "/posts/Arm-Cortex-FPU/": 52
   "/posts/MCU-Pico/": 56
-  "/posts/Debugger/": 123
+  "/posts/Debugger/": 124
   "/posts/MCU-DP2/": 35
   "/tags/cortexm": 1
   "/posts/Terminal/": 19
@@ -52,7 +52,7 @@ pages:
   "/posts/MCU-Pico1/": 59
   "/posts/Timing/": 211
   "/posts/devicetree/": 105
-  "/posts/Linux-BBB/": 48
+  "/posts/Linux-BBB/": 49
   "/posts/OpenOcd/": 92
   "/posts/tmux/": 63
   "/posts/poetry": 1
@@ -66,7 +66,7 @@ pages:
   "/posts/PCAN/": 144
   "/posts/Early-console/": 54
   "/posts/op4a06/": 36
-  "/posts/Memorylayout/": 147
+  "/posts/Memorylayout/": 148
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
   "/posts/Linux-BBB-mount/": 34
@@ -97,11 +97,11 @@ pages:
   "/posts/cmake0": 1
   "/posts/hallo": 1
   "/posts/Cmake1/": 18
-  "/posts/miniconda/": 22
+  "/posts/miniconda/": 23
   "/posts/Poetry/": 40
   "/categories/ai/": 9
   "/categories/licheepi/": 14
-  "/posts/Arm-CortexM/": 47
+  "/posts/Arm-CortexM/": 48
   "/categories/embedded-systems/": 7
   "/page6/": 13
   "/posts/Hallo/": 10
@@ -135,7 +135,7 @@ pages:
   "/page7/": 12
   "/tags/riscv": 1
   "/posts/op4a02/index.html": 1
-  "/posts/imx-dram/": 53
+  "/posts/imx-dram/": 54
   "/posts/linux-bbb-eth": 1
   "/categories/pico/": 2
   "/posts/mpu1": 1
