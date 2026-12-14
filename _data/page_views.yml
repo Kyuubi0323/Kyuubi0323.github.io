@@ -1,19 +1,19 @@
 ---
 pages:
-  "/": 774
+  "/": 782
   "/posts/op4a05/": 27
   "/posts/mpu0/": 66
-  "/posts/op4a01/": 140
+  "/posts/op4a01/": 141
   "/posts/Linux-Lichee01/": 80
   "/posts/Linux-Lichee03/": 63
   "/posts/mpu2/": 61
   "/posts/mpu1/": 73
-  "/posts/op4a04/": 58
+  "/posts/op4a04/": 59
   "/posts/op4a03/": 71
   "/page3/": 31
   "/posts/MCU-Pico3/": 33
   "/verify-ignore-build-test": 1
-  "/posts/Linux-Lichee05/": 97
+  "/posts/Linux-Lichee05/": 98
   "/posts/Linux-Lichee02/": 115
   "/posts/Linux-BBB-serial/": 54
   "/tags/lichee/": 13
@@ -30,9 +30,9 @@ pages:
   "/tags/build-system/": 6
   "/posts/op4a02/": 62
   "/posts/Linux-BBB-wlan/": 36
-  "/posts/Fix-vmware/": 258
+  "/posts/Fix-vmware/": 259
   "/posts/Linux-udev/": 113
-  "/posts/MCU-Pico2/": 203
+  "/posts/MCU-Pico2/": 204
   "/posts/SIMD/": 76
   "/posts/MCU-Pico4/": 163
   "/about/": 34
@@ -74,7 +74,7 @@ pages:
   "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 86
+  "/posts/glibc-libc/": 87
   "/posts/simd": 1
   "/posts/MCU-DP3/": 22
   "/posts/openocd": 2
