@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 786
+  "/": 793
   "/posts/op4a05/": 28
   "/posts/mpu0/": 66
   "/posts/op4a01/": 141
@@ -13,7 +13,7 @@ pages:
   "/page3/": 31
   "/posts/MCU-Pico3/": 33
   "/verify-ignore-build-test": 1
-  "/posts/Linux-Lichee05/": 99
+  "/posts/Linux-Lichee05/": 100
   "/posts/Linux-Lichee02/": 115
   "/posts/Linux-BBB-serial/": 54
   "/tags/lichee/": 13
@@ -36,8 +36,8 @@ pages:
   "/posts/SIMD/": 76
   "/posts/MCU-Pico4/": 163
   "/about/": 34
-  "/categories/": 62
-  "/posts/CH32V003-01/": 113
+  "/categories/": 63
+  "/posts/CH32V003-01/": 114
   "/posts/Linux-BBB-eth/": 56
   "/posts/Clang/": 103
   "/posts/MCU-DP1/": 29
@@ -45,15 +45,15 @@ pages:
   "/posts/MCU-Pico/": 56
   "/posts/Debugger/": 124
   "/posts/MCU-DP2/": 35
-  "/tags/cortexm": 1
+  "/tags/cortexm": 2
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 54
   "/posts/MCU-Pico1/": 59
-  "/posts/Timing/": 212
+  "/posts/Timing/": 213
   "/posts/devicetree/": 105
   "/posts/Linux-BBB/": 49
-  "/posts/OpenOcd/": 92
+  "/posts/OpenOcd/": 93
   "/posts/tmux/": 63
   "/posts/poetry": 1
   "/categories/poetry": 1
@@ -81,7 +81,7 @@ pages:
   "/categories/fix": 1
   "/posts/mcu-pico1": 1
   "/posts/linux-remote": 2
-  "/tags/": 25
+  "/tags/": 26
   "/categories/linux/": 7
   "/categories/til/": 9
   "/posts/gitchrypick/": 19
@@ -153,7 +153,7 @@ pages:
   "/posts/static-dynamic-lib/": 16
   "/posts/kb-shortcut/": 10
   "/tags/build-system": 1
-  "/posts/sigsys01/": 7
+  "/posts/sigsys01/": 8
   "/tags/mcu": 1
   "/tags/c/": 6
   "/posts/mcu-pico4": 1
