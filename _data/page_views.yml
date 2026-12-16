@@ -1,10 +1,10 @@
 ---
 pages:
-  "/": 793
-  "/posts/op4a05/": 28
+  "/": 796
+  "/posts/op4a05/": 29
   "/posts/mpu0/": 66
-  "/posts/op4a01/": 141
-  "/posts/Linux-Lichee01/": 80
+  "/posts/op4a01/": 142
+  "/posts/Linux-Lichee01/": 81
   "/posts/Linux-Lichee03/": 64
   "/posts/mpu2/": 61
   "/posts/mpu1/": 73
@@ -16,7 +16,7 @@ pages:
   "/posts/Linux-Lichee05/": 100
   "/posts/Linux-Lichee02/": 115
   "/posts/Linux-BBB-serial/": 54
-  "/tags/lichee/": 13
+  "/tags/lichee/": 14
   "/posts/Linux-Lichee04/": 54
   "/posts/Buildroot/": 19
   "/tags/linux/": 13
@@ -28,19 +28,19 @@ pages:
   "/tags/npu/": 9
   "/tags/riscv/": 8
   "/tags/build-system/": 6
-  "/posts/op4a02/": 63
+  "/posts/op4a02/": 64
   "/posts/Linux-BBB-wlan/": 36
-  "/posts/Fix-vmware/": 261
+  "/posts/Fix-vmware/": 262
   "/posts/Linux-udev/": 113
-  "/posts/MCU-Pico2/": 205
-  "/posts/SIMD/": 76
-  "/posts/MCU-Pico4/": 163
+  "/posts/MCU-Pico2/": 206
+  "/posts/SIMD/": 77
+  "/posts/MCU-Pico4/": 164
   "/about/": 34
   "/categories/": 63
   "/posts/CH32V003-01/": 114
   "/posts/Linux-BBB-eth/": 56
   "/posts/Clang/": 103
-  "/posts/MCU-DP1/": 29
+  "/posts/MCU-DP1/": 30
   "/posts/Arm-Cortex-FPU/": 52
   "/posts/MCU-Pico/": 56
   "/posts/Debugger/": 124
@@ -50,7 +50,7 @@ pages:
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 54
   "/posts/MCU-Pico1/": 59
-  "/posts/Timing/": 213
+  "/posts/Timing/": 215
   "/posts/devicetree/": 105
   "/posts/Linux-BBB/": 49
   "/posts/OpenOcd/": 93
@@ -107,11 +107,11 @@ pages:
   "/posts/Hallo/": 10
   "/page5/": 12
   "/posts/Linux-Remote/": 24
-  "/archives/": 30
-  "/posts/tun/": 177
+  "/archives/": 31
+  "/posts/tun/": 178
   "/categories/fix/": 7
   "/categories/development-tools/": 6
-  "/tags/can/": 2
+  "/tags/can/": 3
   "/categories/ch32v/": 5
   "/categories/git/": 8
   "/posts/ripgrep-vs-grep/": 42
@@ -164,3 +164,4 @@ pages:
   "/categories/embedded-systems": 1
   "/hc/sitemap_index.xml": 1
   "/sitemap.txt": 1
+  "/posts/tun": 1
