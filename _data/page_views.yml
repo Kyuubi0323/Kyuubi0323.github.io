@@ -1,10 +1,10 @@
 ---
 pages:
-  "/": 796
+  "/": 799
   "/posts/op4a05/": 29
   "/posts/mpu0/": 66
   "/posts/op4a01/": 142
-  "/posts/Linux-Lichee01/": 81
+  "/posts/Linux-Lichee01/": 82
   "/posts/Linux-Lichee03/": 64
   "/posts/mpu2/": 61
   "/posts/mpu1/": 73
@@ -30,9 +30,9 @@ pages:
   "/tags/build-system/": 6
   "/posts/op4a02/": 64
   "/posts/Linux-BBB-wlan/": 36
-  "/posts/Fix-vmware/": 262
-  "/posts/Linux-udev/": 113
-  "/posts/MCU-Pico2/": 206
+  "/posts/Fix-vmware/": 263
+  "/posts/Linux-udev/": 114
+  "/posts/MCU-Pico2/": 208
   "/posts/SIMD/": 77
   "/posts/MCU-Pico4/": 164
   "/about/": 34
@@ -49,11 +49,11 @@ pages:
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 54
-  "/posts/MCU-Pico1/": 59
-  "/posts/Timing/": 215
+  "/posts/MCU-Pico1/": 60
+  "/posts/Timing/": 216
   "/posts/devicetree/": 105
   "/posts/Linux-BBB/": 49
-  "/posts/OpenOcd/": 93
+  "/posts/OpenOcd/": 94
   "/posts/tmux/": 63
   "/posts/poetry": 1
   "/categories/poetry": 1
@@ -63,9 +63,9 @@ pages:
   "/page2/": 26
   "/posts/gitspare/": 73
   "/posts/early-console": 1
-  "/posts/PCAN/": 145
-  "/posts/Early-console/": 54
-  "/posts/op4a06/": 36
+  "/posts/PCAN/": 146
+  "/posts/Early-console/": 55
+  "/posts/op4a06/": 37
   "/posts/Memorylayout/": 149
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
@@ -108,7 +108,7 @@ pages:
   "/page5/": 12
   "/posts/Linux-Remote/": 24
   "/archives/": 31
-  "/posts/tun/": 178
+  "/posts/tun/": 179
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 3
