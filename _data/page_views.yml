@@ -1,8 +1,8 @@
 ---
 pages:
-  "/": 799
+  "/": 804
   "/posts/op4a05/": 29
-  "/posts/mpu0/": 66
+  "/posts/mpu0/": 67
   "/posts/op4a01/": 142
   "/posts/Linux-Lichee01/": 82
   "/posts/Linux-Lichee03/": 64
@@ -11,16 +11,16 @@ pages:
   "/posts/op4a04/": 59
   "/posts/op4a03/": 71
   "/page3/": 31
-  "/posts/MCU-Pico3/": 33
+  "/posts/MCU-Pico3/": 34
   "/verify-ignore-build-test": 1
-  "/posts/Linux-Lichee05/": 100
+  "/posts/Linux-Lichee05/": 103
   "/posts/Linux-Lichee02/": 115
   "/posts/Linux-BBB-serial/": 54
   "/tags/lichee/": 14
   "/posts/Linux-Lichee04/": 54
   "/posts/Buildroot/": 19
   "/tags/linux/": 13
-  "/tags/mcu/": 28
+  "/tags/mcu/": 29
   "/tags/arm/": 31
   "/tags/sharing/": 9
   "/tags/bbb/": 10
@@ -32,7 +32,7 @@ pages:
   "/posts/Linux-BBB-wlan/": 36
   "/posts/Fix-vmware/": 263
   "/posts/Linux-udev/": 114
-  "/posts/MCU-Pico2/": 208
+  "/posts/MCU-Pico2/": 210
   "/posts/SIMD/": 77
   "/posts/MCU-Pico4/": 164
   "/about/": 34
@@ -43,15 +43,15 @@ pages:
   "/posts/MCU-DP1/": 30
   "/posts/Arm-Cortex-FPU/": 52
   "/posts/MCU-Pico/": 56
-  "/posts/Debugger/": 124
+  "/posts/Debugger/": 125
   "/posts/MCU-DP2/": 35
   "/tags/cortexm": 2
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 54
-  "/posts/MCU-Pico1/": 60
+  "/posts/MCU-Pico1/": 61
   "/posts/Timing/": 216
-  "/posts/devicetree/": 105
+  "/posts/devicetree/": 106
   "/posts/Linux-BBB/": 49
   "/posts/OpenOcd/": 94
   "/posts/tmux/": 63
@@ -66,7 +66,7 @@ pages:
   "/posts/PCAN/": 146
   "/posts/Early-console/": 55
   "/posts/op4a06/": 37
-  "/posts/Memorylayout/": 149
+  "/posts/Memorylayout/": 150
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
   "/posts/Linux-BBB-mount/": 34
@@ -74,7 +74,7 @@ pages:
   "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 88
+  "/posts/glibc-libc/": 89
   "/posts/simd": 1
   "/posts/MCU-DP3/": 22
   "/posts/openocd": 2
@@ -115,7 +115,7 @@ pages:
   "/categories/ch32v/": 5
   "/categories/git/": 8
   "/posts/ripgrep-vs-grep/": 42
-  "/posts/Linux-BBB-screen/": 9
+  "/posts/Linux-BBB-screen/": 10
   "/categories/mcu/": 4
   "/posts/Cmake0/": 14
   "/categories/beaglebone/": 3
