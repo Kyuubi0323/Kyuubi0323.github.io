@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 804
+  "/": 811
   "/posts/op4a05/": 29
   "/posts/mpu0/": 67
   "/posts/op4a01/": 142
@@ -15,7 +15,7 @@ pages:
   "/verify-ignore-build-test": 1
   "/posts/Linux-Lichee05/": 103
   "/posts/Linux-Lichee02/": 115
-  "/posts/Linux-BBB-serial/": 54
+  "/posts/Linux-BBB-serial/": 55
   "/tags/lichee/": 14
   "/posts/Linux-Lichee04/": 54
   "/posts/Buildroot/": 19
@@ -34,12 +34,12 @@ pages:
   "/posts/Linux-udev/": 114
   "/posts/MCU-Pico2/": 210
   "/posts/SIMD/": 77
-  "/posts/MCU-Pico4/": 164
+  "/posts/MCU-Pico4/": 165
   "/about/": 34
   "/categories/": 63
-  "/posts/CH32V003-01/": 114
-  "/posts/Linux-BBB-eth/": 56
-  "/posts/Clang/": 103
+  "/posts/CH32V003-01/": 116
+  "/posts/Linux-BBB-eth/": 57
+  "/posts/Clang/": 104
   "/posts/MCU-DP1/": 30
   "/posts/Arm-Cortex-FPU/": 52
   "/posts/MCU-Pico/": 56
@@ -61,12 +61,12 @@ pages:
   "/posts/timing": 2
   "/posts/arm-cortex-fpu2": 1
   "/page2/": 26
-  "/posts/gitspare/": 73
+  "/posts/gitspare/": 74
   "/posts/early-console": 1
   "/posts/PCAN/": 146
   "/posts/Early-console/": 55
   "/posts/op4a06/": 37
-  "/posts/Memorylayout/": 150
+  "/posts/Memorylayout/": 151
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
   "/posts/Linux-BBB-mount/": 34
@@ -106,9 +106,9 @@ pages:
   "/page6/": 13
   "/posts/Hallo/": 10
   "/page5/": 12
-  "/posts/Linux-Remote/": 24
+  "/posts/Linux-Remote/": 25
   "/archives/": 31
-  "/posts/tun/": 179
+  "/posts/tun/": 180
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 3
@@ -165,3 +165,4 @@ pages:
   "/hc/sitemap_index.xml": 1
   "/sitemap.txt": 1
   "/posts/tun": 1
+  "/posts/pcan": 1
