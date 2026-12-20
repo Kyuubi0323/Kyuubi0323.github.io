@@ -1,7 +1,7 @@
 ---
 pages:
-  "/": 811
-  "/posts/op4a05/": 29
+  "/": 815
+  "/posts/op4a05/": 30
   "/posts/mpu0/": 67
   "/posts/op4a01/": 142
   "/posts/Linux-Lichee01/": 82
@@ -11,10 +11,10 @@ pages:
   "/posts/op4a04/": 59
   "/posts/op4a03/": 71
   "/page3/": 31
-  "/posts/MCU-Pico3/": 34
+  "/posts/MCU-Pico3/": 35
   "/verify-ignore-build-test": 1
   "/posts/Linux-Lichee05/": 103
-  "/posts/Linux-Lichee02/": 115
+  "/posts/Linux-Lichee02/": 116
   "/posts/Linux-BBB-serial/": 55
   "/tags/lichee/": 14
   "/posts/Linux-Lichee04/": 54
@@ -29,12 +29,12 @@ pages:
   "/tags/riscv/": 8
   "/tags/build-system/": 6
   "/posts/op4a02/": 64
-  "/posts/Linux-BBB-wlan/": 36
-  "/posts/Fix-vmware/": 263
+  "/posts/Linux-BBB-wlan/": 37
+  "/posts/Fix-vmware/": 264
   "/posts/Linux-udev/": 114
   "/posts/MCU-Pico2/": 210
   "/posts/SIMD/": 77
-  "/posts/MCU-Pico4/": 165
+  "/posts/MCU-Pico4/": 166
   "/about/": 34
   "/categories/": 63
   "/posts/CH32V003-01/": 116
@@ -66,7 +66,7 @@ pages:
   "/posts/PCAN/": 146
   "/posts/Early-console/": 55
   "/posts/op4a06/": 37
-  "/posts/Memorylayout/": 151
+  "/posts/Memorylayout/": 152
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
   "/posts/Linux-BBB-mount/": 34
@@ -74,9 +74,9 @@ pages:
   "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 89
+  "/posts/glibc-libc/": 90
   "/posts/simd": 1
-  "/posts/MCU-DP3/": 22
+  "/posts/MCU-DP3/": 23
   "/posts/openocd": 2
   "/categories/fix": 1
   "/posts/mcu-pico1": 1
@@ -108,7 +108,7 @@ pages:
   "/page5/": 12
   "/posts/Linux-Remote/": 25
   "/archives/": 31
-  "/posts/tun/": 180
+  "/posts/tun/": 181
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 3
@@ -119,7 +119,7 @@ pages:
   "/categories/mcu/": 4
   "/posts/Cmake0/": 14
   "/categories/beaglebone/": 3
-  "/page4/": 18
+  "/page4/": 19
   "/tags/tools/": 7
   "/categories/tools/": 4
   "/categories/design-pattern/": 2
