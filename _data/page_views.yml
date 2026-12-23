@@ -1,12 +1,12 @@
 ---
 pages:
-  "/": 823
+  "/": 831
   "/posts/op4a05/": 30
   "/posts/mpu0/": 67
-  "/posts/op4a01/": 144
-  "/posts/Linux-Lichee01/": 84
-  "/posts/Linux-Lichee03/": 64
-  "/posts/mpu2/": 62
+  "/posts/op4a01/": 145
+  "/posts/Linux-Lichee01/": 86
+  "/posts/Linux-Lichee03/": 65
+  "/posts/mpu2/": 63
   "/posts/mpu1/": 73
   "/posts/op4a04/": 59
   "/posts/op4a03/": 71
@@ -32,26 +32,26 @@ pages:
   "/posts/Linux-BBB-wlan/": 37
   "/posts/Fix-vmware/": 266
   "/posts/Linux-udev/": 114
-  "/posts/MCU-Pico2/": 210
+  "/posts/MCU-Pico2/": 211
   "/posts/SIMD/": 77
   "/posts/MCU-Pico4/": 166
   "/about/": 34
-  "/categories/": 63
+  "/categories/": 64
   "/posts/CH32V003-01/": 118
   "/posts/Linux-BBB-eth/": 57
   "/posts/Clang/": 105
-  "/posts/MCU-DP1/": 30
+  "/posts/MCU-DP1/": 31
   "/posts/Arm-Cortex-FPU/": 52
-  "/posts/MCU-Pico/": 56
-  "/posts/Debugger/": 126
+  "/posts/MCU-Pico/": 57
+  "/posts/Debugger/": 127
   "/posts/MCU-DP2/": 35
   "/tags/cortexm": 2
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 54
   "/posts/MCU-Pico1/": 61
-  "/posts/Timing/": 218
-  "/posts/devicetree/": 106
+  "/posts/Timing/": 219
+  "/posts/devicetree/": 107
   "/posts/Linux-BBB/": 49
   "/posts/OpenOcd/": 94
   "/posts/tmux/": 63
@@ -63,18 +63,18 @@ pages:
   "/page2/": 27
   "/posts/gitspare/": 74
   "/posts/early-console": 1
-  "/posts/PCAN/": 148
+  "/posts/PCAN/": 149
   "/posts/Early-console/": 55
   "/posts/op4a06/": 37
   "/posts/Memorylayout/": 152
   "/posts/op4a05": 1
   "/posts/PortableFW/": 28
   "/posts/Linux-BBB-mount/": 34
-  "/posts/Linux-usermod/": 52
+  "/posts/Linux-usermod/": 53
   "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 92
+  "/posts/glibc-libc/": 93
   "/posts/simd": 1
   "/posts/MCU-DP3/": 23
   "/posts/openocd": 2
@@ -106,9 +106,9 @@ pages:
   "/page6/": 13
   "/posts/Hallo/": 10
   "/page5/": 12
-  "/posts/Linux-Remote/": 25
+  "/posts/Linux-Remote/": 26
   "/archives/": 31
-  "/posts/tun/": 183
+  "/posts/tun/": 184
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 3
@@ -128,7 +128,7 @@ pages:
   "/tags/git/": 4
   "/tags/toolchain/": 2
   "/tags/u-boot/": 4
-  "/index.html": 26
+  "/index.html": 27
   "/posts/fix-vmware": 1
   "/tags/linux": 1
   "/posts/trip0/": 38
@@ -143,7 +143,7 @@ pages:
   "/categories/travel/": 1
   "/tags/life/": 3
   "/tags/tools": 1
-  "/posts/trip1/": 20
+  "/posts/trip1/": 21
   "/posts/trip2/": 29
   "/categories/poetry/": 1
   "/posts/mcu-pico": 2
@@ -169,5 +169,5 @@ pages:
   "/fr/sitemap.xml": 1
   "/tags/administration/": 1
   "/posts/op4a01": 1
-  "/posts/trip3/": 1
+  "/posts/trip3/": 2
   "/posts/fir-filter/": 1
