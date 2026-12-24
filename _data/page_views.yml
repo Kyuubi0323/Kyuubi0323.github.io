@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 831
+  "/": 832
   "/posts/op4a05/": 30
   "/posts/mpu0/": 67
   "/posts/op4a01/": 145
@@ -20,7 +20,7 @@ pages:
   "/posts/Linux-Lichee04/": 54
   "/posts/Buildroot/": 20
   "/tags/linux/": 13
-  "/tags/mcu/": 29
+  "/tags/mcu/": 30
   "/tags/arm/": 31
   "/tags/sharing/": 9
   "/tags/bbb/": 10
@@ -29,7 +29,7 @@ pages:
   "/tags/riscv/": 8
   "/tags/build-system/": 6
   "/posts/op4a02/": 64
-  "/posts/Linux-BBB-wlan/": 37
+  "/posts/Linux-BBB-wlan/": 38
   "/posts/Fix-vmware/": 266
   "/posts/Linux-udev/": 114
   "/posts/MCU-Pico2/": 211
@@ -41,7 +41,7 @@ pages:
   "/posts/Linux-BBB-eth/": 57
   "/posts/Clang/": 105
   "/posts/MCU-DP1/": 31
-  "/posts/Arm-Cortex-FPU/": 52
+  "/posts/Arm-Cortex-FPU/": 53
   "/posts/MCU-Pico/": 57
   "/posts/Debugger/": 127
   "/posts/MCU-DP2/": 35
@@ -50,7 +50,7 @@ pages:
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 54
   "/posts/MCU-Pico1/": 61
-  "/posts/Timing/": 219
+  "/posts/Timing/": 220
   "/posts/devicetree/": 107
   "/posts/Linux-BBB/": 49
   "/posts/OpenOcd/": 94
@@ -74,7 +74,7 @@ pages:
   "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 93
+  "/posts/glibc-libc/": 94
   "/posts/simd": 1
   "/posts/MCU-DP3/": 23
   "/posts/openocd": 2
@@ -118,7 +118,7 @@ pages:
   "/posts/Linux-BBB-screen/": 10
   "/categories/mcu/": 4
   "/posts/Cmake0/": 14
-  "/categories/beaglebone/": 3
+  "/categories/beaglebone/": 4
   "/page4/": 19
   "/tags/tools/": 7
   "/categories/tools/": 4
@@ -128,7 +128,7 @@ pages:
   "/tags/git/": 4
   "/tags/toolchain/": 2
   "/tags/u-boot/": 4
-  "/index.html": 27
+  "/index.html": 29
   "/posts/fix-vmware": 1
   "/tags/linux": 1
   "/posts/trip0/": 38
@@ -169,5 +169,6 @@ pages:
   "/fr/sitemap.xml": 1
   "/tags/administration/": 1
   "/posts/op4a01": 1
-  "/posts/trip3/": 2
+  "/posts/trip3/": 3
   "/posts/fir-filter/": 1
+  "/posts/linux-bbb": 1
