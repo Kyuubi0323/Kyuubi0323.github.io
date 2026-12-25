@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 832
+  "/": 833
   "/posts/op4a05/": 30
   "/posts/mpu0/": 67
   "/posts/op4a01/": 145
@@ -30,15 +30,15 @@ pages:
   "/tags/build-system/": 6
   "/posts/op4a02/": 64
   "/posts/Linux-BBB-wlan/": 38
-  "/posts/Fix-vmware/": 266
+  "/posts/Fix-vmware/": 270
   "/posts/Linux-udev/": 114
   "/posts/MCU-Pico2/": 211
-  "/posts/SIMD/": 77
+  "/posts/SIMD/": 78
   "/posts/MCU-Pico4/": 166
   "/about/": 34
   "/categories/": 64
   "/posts/CH32V003-01/": 118
-  "/posts/Linux-BBB-eth/": 57
+  "/posts/Linux-BBB-eth/": 58
   "/posts/Clang/": 105
   "/posts/MCU-DP1/": 31
   "/posts/Arm-Cortex-FPU/": 53
@@ -48,11 +48,11 @@ pages:
   "/tags/cortexm": 2
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
-  "/posts/Arm-Cortex-FPU2/": 54
+  "/posts/Arm-Cortex-FPU2/": 55
   "/posts/MCU-Pico1/": 61
   "/posts/Timing/": 220
   "/posts/devicetree/": 107
-  "/posts/Linux-BBB/": 49
+  "/posts/Linux-BBB/": 50
   "/posts/OpenOcd/": 94
   "/posts/tmux/": 63
   "/posts/poetry": 1
@@ -65,16 +65,16 @@ pages:
   "/posts/early-console": 1
   "/posts/PCAN/": 149
   "/posts/Early-console/": 55
-  "/posts/op4a06/": 37
+  "/posts/op4a06/": 38
   "/posts/Memorylayout/": 152
   "/posts/op4a05": 1
-  "/posts/PortableFW/": 28
+  "/posts/PortableFW/": 29
   "/posts/Linux-BBB-mount/": 34
   "/posts/Linux-usermod/": 53
   "/posts/Quantization/": 59
   "/archives": 1
   "/tags": 1
-  "/posts/glibc-libc/": 94
+  "/posts/glibc-libc/": 95
   "/posts/simd": 1
   "/posts/MCU-DP3/": 23
   "/posts/openocd": 2
@@ -86,7 +86,7 @@ pages:
   "/categories/til/": 9
   "/posts/gitchrypick/": 19
   "/posts/Buildroot": 3
-  "/posts/op4a03": 2
+  "/posts/op4a03": 3
   "/tags/sharing": 2
   "/posts/linux-bbb-screen": 2
   "/tags/lichee": 1
@@ -103,7 +103,7 @@ pages:
   "/categories/licheepi/": 14
   "/posts/Arm-CortexM/": 48
   "/categories/embedded-systems/": 7
-  "/page6/": 13
+  "/page6/": 14
   "/posts/Hallo/": 10
   "/page5/": 12
   "/posts/Linux-Remote/": 26
@@ -128,14 +128,14 @@ pages:
   "/tags/git/": 4
   "/tags/toolchain/": 2
   "/tags/u-boot/": 4
-  "/index.html": 29
+  "/index.html": 30
   "/posts/fix-vmware": 1
   "/tags/linux": 1
   "/posts/trip0/": 38
   "/page7/": 12
   "/tags/riscv": 1
   "/posts/op4a02/index.html": 1
-  "/posts/imx-dram/": 57
+  "/posts/imx-dram/": 58
   "/posts/linux-bbb-eth": 1
   "/categories/pico/": 2
   "/posts/mpu1": 1
@@ -169,6 +169,6 @@ pages:
   "/fr/sitemap.xml": 1
   "/tags/administration/": 1
   "/posts/op4a01": 1
-  "/posts/trip3/": 3
+  "/posts/trip3/": 4
   "/posts/fir-filter/": 1
   "/posts/linux-bbb": 1
