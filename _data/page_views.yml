@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 833
+  "/": 834
   "/posts/op4a05/": 30
   "/posts/mpu0/": 67
   "/posts/op4a01/": 145
@@ -9,11 +9,11 @@ pages:
   "/posts/mpu2/": 63
   "/posts/mpu1/": 73
   "/posts/op4a04/": 59
-  "/posts/op4a03/": 71
+  "/posts/op4a03/": 72
   "/page3/": 31
   "/posts/MCU-Pico3/": 35
   "/verify-ignore-build-test": 1
-  "/posts/Linux-Lichee05/": 103
+  "/posts/Linux-Lichee05/": 104
   "/posts/Linux-Lichee02/": 116
   "/posts/Linux-BBB-serial/": 55
   "/tags/lichee/": 14
@@ -28,7 +28,7 @@ pages:
   "/tags/npu/": 9
   "/tags/riscv/": 8
   "/tags/build-system/": 6
-  "/posts/op4a02/": 64
+  "/posts/op4a02/": 65
   "/posts/Linux-BBB-wlan/": 38
   "/posts/Fix-vmware/": 270
   "/posts/Linux-udev/": 114
@@ -41,7 +41,7 @@ pages:
   "/posts/Linux-BBB-eth/": 58
   "/posts/Clang/": 105
   "/posts/MCU-DP1/": 31
-  "/posts/Arm-Cortex-FPU/": 53
+  "/posts/Arm-Cortex-FPU/": 54
   "/posts/MCU-Pico/": 57
   "/posts/Debugger/": 127
   "/posts/MCU-DP2/": 35
@@ -49,7 +49,7 @@ pages:
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 55
-  "/posts/MCU-Pico1/": 61
+  "/posts/MCU-Pico1/": 62
   "/posts/Timing/": 220
   "/posts/devicetree/": 107
   "/posts/Linux-BBB/": 50
@@ -66,7 +66,7 @@ pages:
   "/posts/PCAN/": 149
   "/posts/Early-console/": 55
   "/posts/op4a06/": 38
-  "/posts/Memorylayout/": 152
+  "/posts/Memorylayout/": 154
   "/posts/op4a05": 1
   "/posts/PortableFW/": 29
   "/posts/Linux-BBB-mount/": 34
@@ -108,7 +108,7 @@ pages:
   "/page5/": 12
   "/posts/Linux-Remote/": 26
   "/archives/": 31
-  "/posts/tun/": 184
+  "/posts/tun/": 185
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 3
@@ -135,7 +135,7 @@ pages:
   "/page7/": 12
   "/tags/riscv": 1
   "/posts/op4a02/index.html": 1
-  "/posts/imx-dram/": 58
+  "/posts/imx-dram/": 59
   "/posts/linux-bbb-eth": 1
   "/categories/pico/": 2
   "/posts/mpu1": 1
@@ -151,7 +151,7 @@ pages:
   "/posts/ripgrep-vs-grep": 1
   "/posts/mpu2": 1
   "/posts/static-dynamic-lib/": 17
-  "/posts/kb-shortcut/": 10
+  "/posts/kb-shortcut/": 11
   "/tags/build-system": 1
   "/posts/sigsys01/": 9
   "/tags/mcu": 1
@@ -172,3 +172,4 @@ pages:
   "/posts/trip3/": 4
   "/posts/fir-filter/": 1
   "/posts/linux-bbb": 1
+  "/posts/Cmake2/": 1
