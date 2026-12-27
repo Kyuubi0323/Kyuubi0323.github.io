@@ -1,12 +1,12 @@
 ---
 pages:
-  "/": 834
+  "/": 841
   "/posts/op4a05/": 30
-  "/posts/mpu0/": 67
-  "/posts/op4a01/": 145
+  "/posts/mpu0/": 68
+  "/posts/op4a01/": 146
   "/posts/Linux-Lichee01/": 86
-  "/posts/Linux-Lichee03/": 65
-  "/posts/mpu2/": 63
+  "/posts/Linux-Lichee03/": 66
+  "/posts/mpu2/": 64
   "/posts/mpu1/": 73
   "/posts/op4a04/": 59
   "/posts/op4a03/": 72
@@ -15,9 +15,9 @@ pages:
   "/verify-ignore-build-test": 1
   "/posts/Linux-Lichee05/": 104
   "/posts/Linux-Lichee02/": 116
-  "/posts/Linux-BBB-serial/": 55
+  "/posts/Linux-BBB-serial/": 56
   "/tags/lichee/": 14
-  "/posts/Linux-Lichee04/": 54
+  "/posts/Linux-Lichee04/": 55
   "/posts/Buildroot/": 20
   "/tags/linux/": 13
   "/tags/mcu/": 30
@@ -35,9 +35,9 @@ pages:
   "/posts/MCU-Pico2/": 211
   "/posts/SIMD/": 78
   "/posts/MCU-Pico4/": 166
-  "/about/": 34
+  "/about/": 35
   "/categories/": 64
-  "/posts/CH32V003-01/": 118
+  "/posts/CH32V003-01/": 119
   "/posts/Linux-BBB-eth/": 58
   "/posts/Clang/": 105
   "/posts/MCU-DP1/": 31
@@ -53,7 +53,7 @@ pages:
   "/posts/Timing/": 220
   "/posts/devicetree/": 107
   "/posts/Linux-BBB/": 50
-  "/posts/OpenOcd/": 94
+  "/posts/OpenOcd/": 95
   "/posts/tmux/": 63
   "/posts/poetry": 1
   "/categories/poetry": 1
@@ -63,7 +63,7 @@ pages:
   "/page2/": 27
   "/posts/gitspare/": 74
   "/posts/early-console": 1
-  "/posts/PCAN/": 149
+  "/posts/PCAN/": 151
   "/posts/Early-console/": 55
   "/posts/op4a06/": 38
   "/posts/Memorylayout/": 154
@@ -115,8 +115,8 @@ pages:
   "/categories/ch32v/": 5
   "/categories/git/": 9
   "/posts/ripgrep-vs-grep/": 42
-  "/posts/Linux-BBB-screen/": 10
-  "/categories/mcu/": 4
+  "/posts/Linux-BBB-screen/": 11
+  "/categories/mcu/": 5
   "/posts/Cmake0/": 14
   "/categories/beaglebone/": 4
   "/page4/": 19
@@ -133,7 +133,7 @@ pages:
   "/tags/linux": 1
   "/posts/trip0/": 38
   "/page7/": 12
-  "/tags/riscv": 1
+  "/tags/riscv": 2
   "/posts/op4a02/index.html": 1
   "/posts/imx-dram/": 59
   "/posts/linux-bbb-eth": 1
@@ -151,7 +151,7 @@ pages:
   "/posts/ripgrep-vs-grep": 1
   "/posts/mpu2": 1
   "/posts/static-dynamic-lib/": 17
-  "/posts/kb-shortcut/": 11
+  "/posts/kb-shortcut/": 12
   "/tags/build-system": 1
   "/posts/sigsys01/": 9
   "/tags/mcu": 1
@@ -168,7 +168,7 @@ pages:
   "/posts/pcan": 1
   "/fr/sitemap.xml": 1
   "/tags/administration/": 1
-  "/posts/op4a01": 1
+  "/posts/op4a01": 2
   "/posts/trip3/": 4
   "/posts/fir-filter/": 1
   "/posts/linux-bbb": 1
