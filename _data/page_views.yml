@@ -1,16 +1,16 @@
 ---
 pages:
-  "/": 852
+  "/": 860
   "/posts/op4a05/": 30
   "/posts/mpu0/": 68
   "/posts/op4a01/": 147
-  "/posts/Linux-Lichee01/": 86
+  "/posts/Linux-Lichee01/": 87
   "/posts/Linux-Lichee03/": 67
   "/posts/mpu2/": 64
   "/posts/mpu1/": 73
   "/posts/op4a04/": 60
   "/posts/op4a03/": 72
-  "/page3/": 31
+  "/page3/": 32
   "/posts/MCU-Pico3/": 35
   "/verify-ignore-build-test": 1
   "/posts/Linux-Lichee05/": 104
@@ -28,9 +28,9 @@ pages:
   "/tags/npu/": 9
   "/tags/riscv/": 8
   "/tags/build-system/": 6
-  "/posts/op4a02/": 66
+  "/posts/op4a02/": 68
   "/posts/Linux-BBB-wlan/": 38
-  "/posts/Fix-vmware/": 270
+  "/posts/Fix-vmware/": 271
   "/posts/Linux-udev/": 114
   "/posts/MCU-Pico2/": 211
   "/posts/SIMD/": 78
@@ -43,13 +43,13 @@ pages:
   "/posts/MCU-DP1/": 31
   "/posts/Arm-Cortex-FPU/": 54
   "/posts/MCU-Pico/": 57
-  "/posts/Debugger/": 127
+  "/posts/Debugger/": 129
   "/posts/MCU-DP2/": 35
   "/tags/cortexm": 2
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
-  "/posts/Arm-Cortex-FPU2/": 55
-  "/posts/MCU-Pico1/": 63
+  "/posts/Arm-Cortex-FPU2/": 56
+  "/posts/MCU-Pico1/": 65
   "/posts/Timing/": 220
   "/posts/devicetree/": 107
   "/posts/Linux-BBB/": 50
@@ -98,7 +98,7 @@ pages:
   "/posts/hallo": 1
   "/posts/Cmake1/": 18
   "/posts/miniconda/": 23
-  "/posts/Poetry/": 40
+  "/posts/Poetry/": 41
   "/categories/ai/": 9
   "/categories/licheepi/": 14
   "/posts/Arm-CortexM/": 48
@@ -128,11 +128,11 @@ pages:
   "/tags/git/": 4
   "/tags/toolchain/": 2
   "/tags/u-boot/": 4
-  "/index.html": 30
-  "/posts/fix-vmware": 1
+  "/index.html": 31
+  "/posts/fix-vmware": 2
   "/tags/linux": 1
   "/posts/trip0/": 38
-  "/page7/": 12
+  "/page7/": 13
   "/tags/riscv": 2
   "/posts/op4a02/index.html": 1
   "/posts/imx-dram/": 59
@@ -150,7 +150,7 @@ pages:
   "/posts/linux-bbb-serial": 1
   "/posts/ripgrep-vs-grep": 1
   "/posts/mpu2": 1
-  "/posts/static-dynamic-lib/": 17
+  "/posts/static-dynamic-lib/": 18
   "/posts/kb-shortcut/": 12
   "/tags/build-system": 1
   "/posts/sigsys01/": 9
@@ -169,7 +169,7 @@ pages:
   "/fr/sitemap.xml": 1
   "/tags/administration/": 1
   "/posts/op4a01": 2
-  "/posts/trip3/": 4
+  "/posts/trip3/": 5
   "/posts/fir-filter/": 1
   "/posts/linux-bbb": 1
   "/posts/Cmake2/": 1
