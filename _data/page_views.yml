@@ -1,21 +1,21 @@
 ---
 pages:
-  "/": 841
+  "/": 852
   "/posts/op4a05/": 30
   "/posts/mpu0/": 68
-  "/posts/op4a01/": 146
+  "/posts/op4a01/": 147
   "/posts/Linux-Lichee01/": 86
-  "/posts/Linux-Lichee03/": 66
+  "/posts/Linux-Lichee03/": 67
   "/posts/mpu2/": 64
   "/posts/mpu1/": 73
-  "/posts/op4a04/": 59
+  "/posts/op4a04/": 60
   "/posts/op4a03/": 72
   "/page3/": 31
   "/posts/MCU-Pico3/": 35
   "/verify-ignore-build-test": 1
   "/posts/Linux-Lichee05/": 104
-  "/posts/Linux-Lichee02/": 116
-  "/posts/Linux-BBB-serial/": 56
+  "/posts/Linux-Lichee02/": 117
+  "/posts/Linux-BBB-serial/": 57
   "/tags/lichee/": 14
   "/posts/Linux-Lichee04/": 55
   "/posts/Buildroot/": 20
@@ -23,20 +23,20 @@ pages:
   "/tags/mcu/": 30
   "/tags/arm/": 31
   "/tags/sharing/": 9
-  "/tags/bbb/": 10
+  "/tags/bbb/": 11
   "/tags/cortexm/": 6
   "/tags/npu/": 9
   "/tags/riscv/": 8
   "/tags/build-system/": 6
-  "/posts/op4a02/": 65
+  "/posts/op4a02/": 66
   "/posts/Linux-BBB-wlan/": 38
   "/posts/Fix-vmware/": 270
   "/posts/Linux-udev/": 114
   "/posts/MCU-Pico2/": 211
   "/posts/SIMD/": 78
-  "/posts/MCU-Pico4/": 166
+  "/posts/MCU-Pico4/": 167
   "/about/": 35
-  "/categories/": 64
+  "/categories/": 65
   "/posts/CH32V003-01/": 119
   "/posts/Linux-BBB-eth/": 58
   "/posts/Clang/": 105
@@ -49,7 +49,7 @@ pages:
   "/posts/Terminal/": 19
   "/posts/MCU-DP4/": 35
   "/posts/Arm-Cortex-FPU2/": 55
-  "/posts/MCU-Pico1/": 62
+  "/posts/MCU-Pico1/": 63
   "/posts/Timing/": 220
   "/posts/devicetree/": 107
   "/posts/Linux-BBB/": 50
@@ -66,7 +66,7 @@ pages:
   "/posts/PCAN/": 151
   "/posts/Early-console/": 55
   "/posts/op4a06/": 38
-  "/posts/Memorylayout/": 154
+  "/posts/Memorylayout/": 155
   "/posts/op4a05": 1
   "/posts/PortableFW/": 29
   "/posts/Linux-BBB-mount/": 34
@@ -105,10 +105,10 @@ pages:
   "/categories/embedded-systems/": 7
   "/page6/": 14
   "/posts/Hallo/": 10
-  "/page5/": 12
+  "/page5/": 13
   "/posts/Linux-Remote/": 26
-  "/archives/": 31
-  "/posts/tun/": 185
+  "/archives/": 32
+  "/posts/tun/": 187
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 3
@@ -173,3 +173,4 @@ pages:
   "/posts/fir-filter/": 1
   "/posts/linux-bbb": 1
   "/posts/Cmake2/": 1
+  "/posts/imx-dram": 1
