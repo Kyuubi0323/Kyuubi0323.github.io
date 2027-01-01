@@ -1,6 +1,6 @@
 ---
 pages:
-  "/": 884
+  "/": 891
   "/posts/op4a05/": 30
   "/posts/mpu0/": 68
   "/posts/op4a01/": 148
@@ -17,7 +17,7 @@ pages:
   "/posts/Linux-Lichee02/": 117
   "/posts/Linux-BBB-serial/": 57
   "/tags/lichee/": 14
-  "/posts/Linux-Lichee04/": 55
+  "/posts/Linux-Lichee04/": 56
   "/posts/Buildroot/": 20
   "/tags/linux/": 13
   "/tags/mcu/": 31
@@ -30,8 +30,8 @@ pages:
   "/tags/build-system/": 6
   "/posts/op4a02/": 68
   "/posts/Linux-BBB-wlan/": 38
-  "/posts/Fix-vmware/": 272
-  "/posts/Linux-udev/": 114
+  "/posts/Fix-vmware/": 273
+  "/posts/Linux-udev/": 115
   "/posts/MCU-Pico2/": 212
   "/posts/SIMD/": 78
   "/posts/MCU-Pico4/": 168
@@ -42,29 +42,29 @@ pages:
   "/posts/Clang/": 106
   "/posts/MCU-DP1/": 32
   "/posts/Arm-Cortex-FPU/": 54
-  "/posts/MCU-Pico/": 58
+  "/posts/MCU-Pico/": 59
   "/posts/Debugger/": 129
-  "/posts/MCU-DP2/": 35
+  "/posts/MCU-DP2/": 36
   "/tags/cortexm": 2
   "/posts/Terminal/": 19
-  "/posts/MCU-DP4/": 36
+  "/posts/MCU-DP4/": 37
   "/posts/Arm-Cortex-FPU2/": 56
   "/posts/MCU-Pico1/": 65
   "/posts/Timing/": 220
   "/posts/devicetree/": 108
   "/posts/Linux-BBB/": 51
   "/posts/OpenOcd/": 95
-  "/posts/tmux/": 64
+  "/posts/tmux/": 65
   "/posts/poetry": 1
   "/categories/poetry": 1
   "/posts/glibc-libc": 1
   "/posts/timing": 3
   "/posts/arm-cortex-fpu2": 1
   "/page2/": 30
-  "/posts/gitspare/": 74
+  "/posts/gitspare/": 75
   "/posts/early-console": 1
   "/posts/PCAN/": 152
-  "/posts/Early-console/": 55
+  "/posts/Early-console/": 56
   "/posts/op4a06/": 38
   "/posts/Memorylayout/": 156
   "/posts/op4a05": 1
@@ -101,14 +101,14 @@ pages:
   "/posts/Poetry/": 41
   "/categories/ai/": 10
   "/categories/licheepi/": 14
-  "/posts/Arm-CortexM/": 48
+  "/posts/Arm-CortexM/": 50
   "/categories/embedded-systems/": 7
   "/page6/": 14
   "/posts/Hallo/": 10
   "/page5/": 13
   "/posts/Linux-Remote/": 26
   "/archives/": 33
-  "/posts/tun/": 187
+  "/posts/tun/": 188
   "/categories/fix/": 7
   "/categories/development-tools/": 6
   "/tags/can/": 3
@@ -174,3 +174,4 @@ pages:
   "/posts/linux-bbb": 1
   "/posts/Cmake2/": 1
   "/posts/imx-dram": 1
+  "/tags/arm": 2
